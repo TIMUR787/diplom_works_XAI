@@ -1,0 +1,305 @@
+{
+  "dataset": "Criteo Uplift v2.1",
+  "sample_path": "C:\\Users\\Тимур\\Desktop\\диплом\\data\\criteo_sample_150k.csv",
+  "stats": {
+    "n": 149768,
+    "treatment_rate": 0.8500080123925005,
+    "conversion_rate": 0.0030180011751509,
+    "ate_conversion": 0.0016652043886066386,
+    "visit_rate": 0.046558677421077936
+  },
+  "metrics": {
+    "M1_TLearner": {
+      "AUUC": 0.0003,
+      "Qini": 0.0114
+    },
+    "M2_ClassTransformation": {
+      "AUUC": 0.001,
+      "Qini": 0.0336
+    },
+    "M3_UpliftTree": {
+      "AUUC": 0.0042,
+      "Qini": 0.1388
+    },
+    "Baseline_Response": {
+      "AUC_ROC": 0.942
+    }
+  },
+  "spearman": {
+    "M1_vs_M2": {
+      "rho": 0.6084,
+      "p": 0.035806
+    },
+    "M1_vs_M3": {
+      "rho": 0.7408,
+      "p": 0.005847
+    },
+    "M1_uplift_vs_Response": {
+      "rho": 0.7832,
+      "p": 0.002586
+    }
+  },
+  "top_features_m1": [
+    {
+      "feature": "f9",
+      "M1_SHAP": 0.8907380104064941
+    },
+    {
+      "feature": "f8",
+      "M1_SHAP": 0.8204879760742188
+    },
+    {
+      "feature": "f4",
+      "M1_SHAP": 0.3590239882469177
+    },
+    {
+      "feature": "f10",
+      "M1_SHAP": 0.35485199093818665
+    },
+    {
+      "feature": "f2",
+      "M1_SHAP": 0.3532229959964752
+    },
+    {
+      "feature": "f6",
+      "M1_SHAP": 0.288116991519928
+    },
+    {
+      "feature": "f0",
+      "M1_SHAP": 0.23167000710964203
+    },
+    {
+      "feature": "f3",
+      "M1_SHAP": 0.19840200245380402
+    },
+    {
+      "feature": "f7",
+      "M1_SHAP": 0.0702660009264946
+    },
+    {
+      "feature": "f11",
+      "M1_SHAP": 0.043862998485565186
+    }
+  ],
+  "top_features_response": [
+    {
+      "feature": "f9",
+      "Response_SHAP": 0.24653199315071106
+    },
+    {
+      "feature": "f8",
+      "Response_SHAP": 1.7298029661178589
+    },
+    {
+      "feature": "f4",
+      "Response_SHAP": 0.17335499823093414
+    },
+    {
+      "feature": "f10",
+      "Response_SHAP": 0.08801999688148499
+    },
+    {
+      "feature": "f2",
+      "Response_SHAP": 0.14028400182724
+    },
+    {
+      "feature": "f6",
+      "Response_SHAP": 0.21275000274181366
+    },
+    {
+      "feature": "f0",
+      "Response_SHAP": 0.18044200539588928
+    },
+    {
+      "feature": "f3",
+      "Response_SHAP": 0.20970000326633453
+    },
+    {
+      "feature": "f7",
+      "Response_SHAP": 0.028373999521136284
+    },
+    {
+      "feature": "f11",
+      "Response_SHAP": 0.04326299950480461
+    }
+  ],
+  "segment_analysis": {
+    "top_uplift_decile_n": 2996,
+    "top_uplift_actual_uplift": 0.0008059833761153885,
+    "top_response_decile_n": 2996,
+    "top_response_actual_uplift": 0.005350326129429803
+  },
+  "decile_analysis": [
+    {
+      "decile": 1,
+      "n": 3077,
+      "mean_predicted_uplift": -0.004436313174664974,
+      "actual_uplift": 0.0031621456237671966,
+      "dominant_shap_feature": "f8",
+      "mean_dominant_shap": 0.9996157288551331
+    },
+    {
+      "decile": 2,
+      "n": 2944,
+      "mean_predicted_uplift": 4.263966184225865e-05,
+      "actual_uplift": 0.0,
+      "dominant_shap_feature": "f8",
+      "mean_dominant_shap": 1.1049762964248657
+    },
+    {
+      "decile": 3,
+      "n": 2999,
+      "mean_predicted_uplift": 5.5683409300399944e-05,
+      "actual_uplift": 0.0,
+      "dominant_shap_feature": "f8",
+      "mean_dominant_shap": 1.0860605239868164
+    },
+    {
+      "decile": 4,
+      "n": 2963,
+      "mean_predicted_uplift": 7.056035246932879e-05,
+      "actual_uplift": 0.00040192926045016077,
+      "dominant_shap_feature": "f8",
+      "mean_dominant_shap": 1.0688139200210571
+    },
+    {
+      "decile": 5,
+      "n": 2997,
+      "mean_predicted_uplift": 9.116705768974498e-05,
+      "actual_uplift": 0.00039277297721916735,
+      "dominant_shap_feature": "f8",
+      "mean_dominant_shap": 1.0065855979919434
+    },
+    {
+      "decile": 6,
+      "n": 2994,
+      "mean_predicted_uplift": 0.00015793369675520808,
+      "actual_uplift": 0.0007895775759968417,
+      "dominant_shap_feature": "f9",
+      "mean_dominant_shap": 1.0593984127044678
+    },
+    {
+      "decile": 7,
+      "n": 3025,
+      "mean_predicted_uplift": 0.00033409291063435376,
+      "actual_uplift": 0.0011673151750972762,
+      "dominant_shap_feature": "f9",
+      "mean_dominant_shap": 1.1078450679779053
+    },
+    {
+      "decile": 8,
+      "n": 2964,
+      "mean_predicted_uplift": 0.0006754546193405986,
+      "actual_uplift": 0.0007936507936507937,
+      "dominant_shap_feature": "f9",
+      "mean_dominant_shap": 1.111628770828247
+    },
+    {
+      "decile": 9,
+      "n": 2995,
+      "mean_predicted_uplift": 0.0017426348058506846,
+      "actual_uplift": 0.002347417840375587,
+      "dominant_shap_feature": "f9",
+      "mean_dominant_shap": 1.0880995988845825
+    },
+    {
+      "decile": 10,
+      "n": 2996,
+      "mean_predicted_uplift": 0.019855307415127754,
+      "actual_uplift": 0.0008059833761153885,
+      "dominant_shap_feature": "f9",
+      "mean_dominant_shap": 0.7700139880180359
+    }
+  ],
+  "segment_shap_profiles": {
+    "bottom_uplift_decile": {
+      "n": 219,
+      "top3_features": [
+        "f8",
+        "f9",
+        "f4"
+      ],
+      "top3_values": [
+        0.9996,
+        0.7457,
+        0.3882
+      ]
+    },
+    "top_uplift_decile": {
+      "n": 209,
+      "top3_features": [
+        "f9",
+        "f8",
+        "f4"
+      ],
+      "top3_values": [
+        0.77,
+        0.6798,
+        0.5214
+      ]
+    }
+  },
+  "lime_local_max_uplift": [
+    {
+      "feature": "f1 > 10.06",
+      "weight": 0.0234
+    },
+    {
+      "feature": "f4 > 10.28",
+      "weight": 0.0202
+    },
+    {
+      "feature": "f9 > 13.19",
+      "weight": 0.0064
+    },
+    {
+      "feature": "f10 > 5.30",
+      "weight": 0.0058
+    },
+    {
+      "feature": "f8 <= 3.91",
+      "weight": 0.0056
+    },
+    {
+      "feature": "f7 > 4.83",
+      "weight": 0.0035
+    }
+  ],
+  "pd_top_feature": "f9",
+  "black_box_xai_map": [
+    {
+      "model": "M1 T-Learner (XGBoost x2)",
+      "black_box": true,
+      "xai_method": "TreeSHAP(tau_hat), LIME, PD",
+      "purpose": "Объяснить uplift-скор чёрного ящика; обосновать таргетинг",
+      "applied": true
+    },
+    {
+      "model": "M2 Class transformation (XGBoost)",
+      "black_box": true,
+      "xai_method": "TreeSHAP(P(Z=1|X))",
+      "purpose": "Интерпретация скора преобразования класса",
+      "applied": true
+    },
+    {
+      "model": "M3 Uplift-дерево",
+      "black_box": false,
+      "xai_method": "Правила листьев (внутренняя интерпретируемость)",
+      "purpose": "Эталон сегментов; сверка с SHAP M1",
+      "applied": true
+    },
+    {
+      "model": "Response baseline (XGBoost)",
+      "black_box": true,
+      "xai_method": "TreeSHAP(P(Y=1|X))",
+      "purpose": "Показать ловушку: важность отклика ≠ uplift",
+      "applied": true
+    }
+  ],
+  "tree_rules_excerpt": "|--- f4 <= 12.45\n|   |--- f3 <= 1.71\n|   |   |--- f8 <= 3.80\n|   |   |   |--- f10 <= 5.31\n|   |   |   |   |--- value: [0.03]\n|   |   |   |--- f10 >  5.31\n|   |   |   |   |--- value: [0.09]\n|   |   |--- f8 >  3.80\n|   |   |   |--- f3 <= -2.43\n|   |   |   |   |--- value: [0.03]\n|   |   |   |--- f3 >  -2.43\n|   |   |   |   |--- truncated branch of depth 2\n|   |--- f3 >  1.71\n|   |   |--- f9 <= 45.88\n|   |   |   |--- f8 <= 3.82\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |   |--- f8 >  3.82\n|   |   |   |   |--- truncated branch of depth 2\n|   |   |--- f9 >  45.88\n|   |   |   |--- value: [-0.05]\n|--- f4 >  12.45\n|   |--- value: [0.10]\n",
+  "hypotheses": {
+    "H1_M1_M3_spearman_positive": true,
+    "H2_top_uplift_vs_response_differ": true,
+    "H3_uplift_response_shap_differ": true
+  }
+}
